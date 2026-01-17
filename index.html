@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's 2026 | A Cinematic Experience</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="page-container">
+        <!-- Page 1: Welcome & Question -->
+        <div class="page page-1 active">
+            <div class="petals-container" id="petals"></div>
+            
+            <h1 class="title-text">Welcome to this Year 2026 Valentine's...</h1>
+            <h2 class="question-text">Will you be my Valentine?</h2>
+            
+            <div class="button-container">
+                <button class="btn btn-primary btn-yes" id="yes-btn">
+                    <i class="fas fa-heart heart"></i> Yes ❤️
+                </button>
+                <button class="btn btn-secondary btn-no" id="no-btn">
+                    No
+                </button>
+            </div>
+        </div>
+
+        <!-- Page 2: Upload & Intro -->
+        <div class="page page-2">
+            <div class="floating-hearts" id="hearts"></div>
+            
+            <h1 class="page-2-title" id="animated-title">THE TWO VALENTINES OF THE YEAR</h1>
+            
+            <div class="upload-container">
+                <div class="upload-section">
+                    <div class="upload-icon">
+                        <i class="fas fa-user-heart"></i>
+                    </div>
+                    <div class="upload-placeholder" id="upload-placeholder-1">
+                        <i class="fas fa-user-circle fa-3x"></i>
+                        <p>Valentine 1</p>
+                        <input type="file" id="file-input-1" accept="image/*" style="display: none;">
+                    </div>
+                    <div class="upload-btn" id="upload-btn-1">Upload Photo</div>
+                    <input type="text" class="name-input" id="name-input-1" placeholder="Enter name for Valentine 1">
+                </div>
+                
+                <div class="upload-section">
+                    <div class="upload-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="upload-placeholder" id="upload-placeholder-2">
+                        <i class="fas fa-user-circle fa-3x"></i>
+                        <p>Valentine 2</p>
+                        <input type="file" id="file-input-2" accept="image/*" style="display: none;">
+                    </div>
+                    <div class="upload-btn" id="upload-btn-2">Upload Photo</div>
+                    <input type="text" class="name-input" id="name-input-2" placeholder="Enter name for Valentine 2">
+                </div>
+            </div>
+            
+            <button class="btn btn-primary continue-btn" id="continue-btn" disabled>
+                Continue <i class="fas fa-heart"></i>
+            </button>
+        </div>
+
+        <!-- Page 3: Celebration -->
+        <div class="page page-3" id="page-3">
+            <div class="fireworks-container" id="fireworks"></div>
+            <div class="flowers-container" id="flowers"></div>
+            
+            <h1 class="celebration-title">Celebrating Love!</h1>
+            
+            <div class="couple-container">
+                <div class="couple-image" id="celebration-img-1">
+                    <img src="" alt="Valentine 1">
+                </div>
+                <div class="couple-image" id="celebration-img-2">
+                    <img src="" alt="Valentine 2">
+                </div>
+            </div>
+            
+            <div class="couple-names">
+                <span class="name-display" id="celebration-name-1">Valentine 1</span>
+                <span class="heart">❤️</span>
+                <span class="name-display" id="celebration-name-2">Valentine 2</span>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn btn-primary save-btn" id="save-btn">
+                    <i class="fas fa-camera"></i> Save as Image 💾
+                </button>
+                <button class="btn btn-secondary video-btn" id="video-btn">
+                    <i class="fas fa-video"></i> Record Short Video 🎥
+                </button>
+            </div>
+            
+            <div class="video-container" id="video-container">
+                <video id="recorded-video" controls style="display: none; max-width: 90%; margin: 20px auto;"></video>
+                <a id="video-download-link" style="display: none; margin-top: 10px;">Download Video</a>
+            </div>
+            <div class="video-controls">
+    <button class="btn btn-secondary" id="play-video-btn" style="display: none;">
+        <i class="fas fa-play"></i> Play Video
+    </button>
+    <button class="btn btn-secondary" id="retake-video-btn" style="display: none;">
+        <i class="fas fa-redo"></i> Retake
+    </button>
+</div>
+        </div>
+
+        <!-- Rejection Message -->
+        <div class="rejection-message" id="rejection-message">
+            <p class="rejection-text">I loved you with all my heart anyway... no problem at all.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
